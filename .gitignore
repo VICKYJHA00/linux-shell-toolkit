@@ -1,0 +1,13 @@
+# Editor swap and backup files
+*.swp
+*.swo
+*~
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Temporary output
+*.tmp
+*.log
